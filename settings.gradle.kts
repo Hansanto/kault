@@ -25,7 +25,7 @@ dependencyResolutionManagement {
             version("slf4j", "2.0.20")
             version("dokka", "2.3.0")
             version("detekt", "1.23.8")
-            version("ktlint", "14.2.0")
+            version("ktlint", "15.0.0")
             version("deployer", "0.18.0")
 
             plugin("kt-multiplatform", "org.jetbrains.kotlin.multiplatform").versionRef("kotlin")
