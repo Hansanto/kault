@@ -18,7 +18,7 @@ dependencyResolutionManagement {
             version("ksp", "2.3.16")
             version("kotest", "6.3.0")
             version("kover", "0.9.11")
-            version("kotlinx-datetime", "0.8.0-0.6.x-compat")
+            version("kotlinx-datetime", "0.9.0-0.6.x-compat")
             version("kotlinx-coroutines", "1.11.0")
             version("kotlinx-io", "0.9.3")
             version("resources", "0.16.3")
