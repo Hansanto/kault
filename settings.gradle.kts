@@ -13,7 +13,7 @@ dependencyResolutionManagement {
         }
 
         create("libs") {
-            version("kotlin", "2.4.21")
+            version("kotlin", "2.5.0")
             version("kotlin-serialization", "1.13.0")
             version("ksp", "2.3.16")
             version("kotest", "6.3.0")
